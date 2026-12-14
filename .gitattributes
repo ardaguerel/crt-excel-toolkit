@@ -1,0 +1,2 @@
+# Keep VBA modules byte-for-byte (Windows line endings are needed for File > Import)
+*.bas -text
