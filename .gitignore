@@ -1,0 +1,11 @@
+# Keep data out of the repository: no workbooks or exports
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+*.csv
+# Excel lock files and system clutter
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
